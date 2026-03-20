@@ -1,0 +1,7 @@
+{
+  "name": "Sermon Studio",
+  "description": "A comprehensive sermon preparation application for pastors and ministry leaders to draft, organize, and refine sermons with AI-powered analysis, smart merging, and voice features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
